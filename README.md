@@ -74,3 +74,7 @@ chaîne. `limit=100` règle le nombre de derniers messages parcourus.
 - Au premier lien privé, le script charge une fois la liste de vos conversations pour retrouver la chaîne :
   cela peut prendre quelques secondes.
 - Quand Telegram limite les requêtes (*flood wait*), le script attend le délai imposé puis reprend tout seul.
+
+## Licence
+
+Distribué sous licence MIT : voir [LICENSE](LICENSE).
