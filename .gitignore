@@ -1,0 +1,11 @@
+# Secrets : identifiants d'API et session Telegram (donne accès au compte)
+.env
+*.session
+*.session-journal
+
+# Environnement Python
+venv/
+__pycache__/
+
+# Fichiers téléchargés
+tel_downloads/

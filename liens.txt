@@ -1,0 +1,17 @@
+# Liens des messages Telegram à télécharger : un lien par ligne.
+# Les lignes qui commencent par # sont ignorées, ainsi que les lignes vides.
+# Lien d'un message : clic droit (ou appui long) sur le message > « Copier le lien du message ».
+#
+# Utilisation : python download.py --file liens.txt
+#
+# Exemples (remplacez par vos liens, puis retirez le # en début de ligne) :
+
+# Chaîne ou groupe public : https://t.me/<nom>/<n° du message>
+# https://t.me/nomdelachaine/174
+# https://t.me/nomdelachaine/175
+
+# Chaîne ou groupe privé (votre compte doit en être membre) : https://t.me/c/<id>/<n° du message>
+# https://t.me/c/1234567890/56
+
+# Message dans un sujet de groupe : https://t.me/<nom ou c/id>/<n° du sujet>/<n° du message>
+# https://t.me/nomdugroupe/12/345
